@@ -1,0 +1,125 @@
+name: Every library, every day
+
+# Free from start to end: no key is used and nothing is paid for.
+
+on:
+  schedule:
+    - cron: "25 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: daily
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy: &machines
+      fail-fast: false
+      matrix:
+        machine: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -q -U "yt-dlp[default,deno]" pytube pytubefix youtube-dl youtube-transcript-api
+      - run: python checks/python.py found/python-${{ matrix.machine }}.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: python-${{ matrix.machine }}
+          path: found
+
+  node:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy: *machines
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: >
+          npm install --no-save --no-package-lock --no-audit --no-fund ytdl-core@latest @distube/ytdl-core@latest youtubei.js@latest
+          youtube-dl-exec@latest youtube-transcript@latest youtube-transcript-plus@latest youtube-caption-extractor@latest
+        env:
+          GITHUB_TOKEN: ${{ github.token }} # youtube-dl-exec asks GitHub for the newest yt-dlp while it is installed
+      - run: node checks/node.mjs found/node-${{ matrix.machine }}.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: node-${{ matrix.machine }}
+          path: found
+
+  php:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        library: [athlon1600, kclauhk]
+        machine: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.5"
+          coverage: none
+      - run: composer require ${{ matrix.library }}/youtube-downloader --no-interaction --no-progress
+      - run: php checks/php.php ${{ matrix.library }}/youtube-downloader found/php-${{ matrix.library }}-${{ matrix.machine }}.json || test -s found/php-${{ matrix.library }}-${{ matrix.machine }}.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: php-${{ matrix.library }}-${{ matrix.machine }}
+          path: found
+
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy: *machines
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          cache: false
+      - run: go get github.com/kkdai/youtube/v2@latest && go run . ../../found/go-${{ matrix.machine }}.json
+        working-directory: checks/go
+      - uses: actions/upload-artifact@v7
+        with:
+          name: go-${{ matrix.machine }}
+          path: found
+
+  dotnet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy: *machines
+    steps:
+      - uses: actions/checkout@v7
+      - run: dotnet run -- ../../found/dotnet-${{ matrix.machine }}.json
+        working-directory: checks/dotnet
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dotnet-${{ matrix.machine }}
+          path: found
+
+  publish:
+    needs: [python, node, php, go, dotnet]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          path: found
+          merge-multiple: true
+      - run: |
+          python3 publish.py "$(date -u +%F)" found/*.json
+          git config user.name Suprsonic
+          git config user.email support@suprsonic.ai
+          git add README.md status.json history.csv
+          git commit -m "What each library got on $(date -u +%F)"
+          git push
+          sed -n '/<!-- results -->/,/<!-- \/results -->/p' README.md >> "$GITHUB_STEP_SUMMARY"

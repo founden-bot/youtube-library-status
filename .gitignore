@@ -1,0 +1,7 @@
+found/
+node_modules/
+vendor/
+composer.*
+bin/
+obj/
+__pycache__/
