@@ -1,0 +1,478 @@
+{
+ "checked": "2026-12-25",
+ "videos": 8,
+ "only_video": "dQw4w9WgXcQ",
+ "libraries": [
+  {
+   "library": "yt-dlp",
+   "language": "Python",
+   "kind": "file",
+   "version": "2026.12.12",
+   "arrived": 3,
+   "of": 24,
+   "verdict": "refused on servers",
+   "said": "RuntimeError: ERROR: [youtube] ...: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how",
+   "home": [
+    8,
+    8,
+    "2026-12-24",
+    "2026.12.12"
+   ],
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "2026.12.12",
+     "arrived": 3,
+     "of": 24
+    }
+   ],
+   "slug": "yt-dlp",
+   "update": "pip install -U \"yt-dlp[default,deno]\"",
+   "note": "Since the end of 2025 YouTube asks for a JavaScript runtime. The command above brings Deno along, and an old yt-dlp without it misses formats on any machine. New versions come out every few weeks, so update first.",
+   "page": "yt-dlp",
+   "package": "yt-dlp-suprsonic",
+   "released": "2026-12-13"
+  },
+  {
+   "library": "pytube",
+   "language": "Python",
+   "kind": "file",
+   "version": "17.0.0",
+   "arrived": 3,
+   "of": 24,
+   "verdict": "refused on servers",
+   "said": "HTTPError: HTTP Error 404: Not Found",
+   "home": [
+    8,
+    8,
+    "2026-12-23",
+    "16.2.1"
+   ],
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "17.0.0",
+     "arrived": 3,
+     "of": 24
+    }
+   ],
+   "slug": "pytube",
+   "update": "pip install -U pytube",
+   "note": "Version 15.0.0 of May 2023, which many projects still have, gets nothing, not even at home. New versions have come out since 21 December 2026. They need a recent Python, and FFmpeg to join picture and sound. If pip keeps giving you 15.0.0, your Python is too old for them.",
+   "page": "pytube",
+   "package": "pytube-suprsonic",
+   "released": "2026-12-24"
+  },
+  {
+   "library": "pytubefix",
+   "language": "Python",
+   "kind": "file",
+   "version": "11.5.0",
+   "arrived": 3,
+   "of": 24,
+   "verdict": "refused on servers",
+   "said": "BotDetection: ... This request was detected as a bot. DO NOT OPEN AN ISSUE! See more details at https://pytubefix.readthedocs.io/en/latest/user/po_token.html",
+   "home": [
+    5,
+    8,
+    "2026-12-23",
+    "11.5.0"
+   ],
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "11.5.0",
+     "arrived": 3,
+     "of": 24
+    }
+   ],
+   "slug": "pytubefix",
+   "update": "pip install -U pytubefix",
+   "note": "On 23 December 2026 get_highest_resolution() found no file at home for any of the eight videos. Asked for any video file, picture and sound apart, it got five of the eight.",
+   "page": "pytube",
+   "package": "pytube-suprsonic",
+   "released": "2026-12-23"
+  },
+  {
+   "library": "youtube-dl",
+   "language": "Python",
+   "kind": "file",
+   "version": "2021.12.17",
+   "arrived": 0,
+   "of": 24,
+   "verdict": "no video arrives",
+   "said": "RuntimeError: ERROR: Sign in to confirm you’re not a bot",
+   "home": null,
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "2021.12.17",
+     "arrived": 0,
+     "of": 24
+    }
+   ],
+   "slug": "youtube-dl",
+   "update": "pip install -U \"yt-dlp[default,deno]\"",
+   "note": "The version pip installed on 25 December 2026 was of December 2021. yt-dlp is the copy that is kept up: it takes the same options, so in most scripts the name is all that changes.",
+   "page": "yt-dlp",
+   "package": "yt-dlp-suprsonic",
+   "released": "2021-12-16"
+  },
+  {
+   "library": "youtube-transcript-api",
+   "language": "Python",
+   "kind": "transcript",
+   "version": "1.2.6",
+   "arrived": 3,
+   "of": 24,
+   "verdict": "refused on servers",
+   "said": "RequestBlocked: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=...! This is most likely caused by: YouTube is blocking requests from your IP. This usually is due to one of the following rea",
+   "home": [
+    8,
+    8,
+    "2026-12-23",
+    "1.2.6"
+   ],
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "1.2.6",
+     "arrived": 3,
+     "of": 24
+    }
+   ],
+   "slug": "youtube-transcript-api",
+   "update": "pip install -U youtube-transcript-api",
+   "note": "On a server it says RequestBlocked or IpBlocked, and its own README explains why: YouTube blocks most addresses known to belong to cloud providers.",
+   "page": "youtube-transcript-api",
+   "package": "youtube-transcript-api-suprsonic",
+   "released": "2026-12-03"
+  },
+  {
+   "library": "ytdl-core",
+   "language": "Node",
+   "kind": "file",
+   "version": "4.11.5",
+   "arrived": 0,
+   "of": 24,
+   "verdict": "no video arrives",
+   "said": "Error: Status code: 410",
+   "home": [
+    0,
+    8,
+    "2026-12-23",
+    "4.11.5"
+   ],
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "4.11.5",
+     "arrived": 0,
+     "of": 24
+    }
+   ],
+   "slug": "ytdl-core",
+   "update": "npm install @distube/ytdl-core@latest",
+   "note": "Its README says that development is paused since 14 July 2023, and points to @distube/ytdl-core. YouTube has changed its player since, so nothing on your side repairs it. Version 5 of @distube/ytdl-core has other calls, so changing the name alone is not enough.",
+   "page": "ytdl-core",
+   "package": "ytdl-core-suprsonic",
+   "released": "2023-07-14"
+  },
+  {
+   "library": "@distube/ytdl-core",
+   "language": "Node",
+   "kind": "file",
+   "version": "5.2.3",
+   "arrived": 3,
+   "of": 24,
+   "verdict": "refused on servers",
+   "said": "YtdlError: Could not play ...: Sign in to confirm you’re not a bot",
+   "home": [
+    8,
+    8,
+    "2026-12-23",
+    "5.2.3"
+   ],
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "5.2.3",
+     "arrived": 3,
+     "of": 24
+    }
+   ],
+   "slug": "distube-ytdl-core",
+   "update": "npm install @distube/ytdl-core@latest",
+   "note": "Version 5 is a rewrite with other calls than version 4, and version 4 gets nothing any more. It needs a recent Node (22.22.2, 24.15 or 26), and gives picture and sound as two files that you join with FFmpeg.",
+   "page": "ytdl-core",
+   "package": "ytdl-core-suprsonic",
+   "released": "2026-12-11"
+  },
+  {
+   "library": "youtubei.js",
+   "language": "Node",
+   "kind": "file",
+   "version": "18.3.0",
+   "arrived": 3,
+   "of": 24,
+   "verdict": "refused on servers",
+   "said": "Error: Video is login required",
+   "home": [
+    4,
+    8,
+    "2026-12-23",
+    "18.3.0"
+   ],
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "18.3.0",
+     "arrived": 3,
+     "of": 24
+    }
+   ],
+   "slug": "youtubei-js",
+   "update": "npm install youtubei.js@latest",
+   "note": "It asks as one of YouTube's own apps, and which one makes the difference: we try five. Its getTranscript() answered with an error 400 for every video on 23 December 2026, at home too.",
+   "page": "youtubei-js",
+   "package": "youtubei.js-suprsonic",
+   "released": "2026-10-23"
+  },
+  {
+   "library": "youtube-dl-exec",
+   "language": "Node",
+   "kind": "file",
+   "version": "3.1.20",
+   "arrived": 3,
+   "of": 24,
+   "verdict": "refused on servers",
+   "said": "Error: ERROR: [youtube] ...: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-p",
+   "home": [
+    8,
+    8,
+    "2026-12-23",
+    "3.1.20"
+   ],
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "3.1.20",
+     "arrived": 3,
+     "of": 24
+    }
+   ],
+   "slug": "youtube-dl-exec",
+   "update": "npm install youtube-dl-exec@latest",
+   "note": "It starts yt-dlp, which it downloads when it is installed. So an old install carries an old yt-dlp: install it again to get the newest one. It needs Python 3.11 or newer on Linux and macOS. If the installation ends with \"API rate limit exceeded\", GitHub refused your build machine: set GITHUB_TOKEN there.",
+   "page": "youtube-dl-exec",
+   "package": "youtube-dl-exec-suprsonic",
+   "released": "2026-11-24"
+  },
+  {
+   "library": "youtube-transcript",
+   "language": "Node",
+   "kind": "transcript",
+   "version": "1.3.1",
+   "arrived": 3,
+   "of": 24,
+   "verdict": "refused on servers",
+   "said": "Error: [YoutubeTranscript] 🚨 Transcript is disabled on this video (...)",
+   "home": [
+    8,
+    8,
+    "2026-12-23",
+    "1.3.1"
+   ],
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "1.3.1",
+     "arrived": 3,
+     "of": 24
+    }
+   ],
+   "slug": "youtube-transcript",
+   "update": "npm install youtube-transcript@latest",
+   "note": "On a server it says \"Transcript is disabled on this video\". That is usually not true: YouTube asked for a sign-in, and the library took the missing list for an answer.",
+   "page": "youtube-transcript",
+   "package": "youtube-transcript-suprsonic",
+   "released": "2026-04-25"
+  },
+  {
+   "library": "youtube-transcript-plus",
+   "language": "Node",
+   "kind": "transcript",
+   "version": "2.0.6",
+   "arrived": 3,
+   "of": 24,
+   "verdict": "refused on servers",
+   "said": "YoutubeTranscriptTooManyRequestError: YouTube is receiving too many requests from your IP address. Please try again later or use a proxy. If the issue persists, consider reducing the frequency of requests.",
+   "home": [
+    8,
+    8,
+    "2026-12-23",
+    "2.0.5"
+   ],
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "2.0.6",
+     "arrived": 3,
+     "of": 24
+    }
+   ],
+   "slug": "youtube-transcript-plus",
+   "update": "npm install youtube-transcript-plus@latest",
+   "note": "On a server it says that no transcripts are available, or that the video was removed. Usually neither is true: YouTube refused the request.",
+   "page": "youtube-transcript",
+   "package": "youtube-transcript-suprsonic",
+   "released": "2026-12-24"
+  },
+  {
+   "library": "youtube-caption-extractor",
+   "language": "Node",
+   "kind": "transcript",
+   "version": "1.10.3",
+   "arrived": 3,
+   "of": 24,
+   "verdict": "refused on servers",
+   "said": "Error: Video not playable on any client. Attempts: ios: LOGIN_REQUIRED - Sign in to confirm you’re not a bot android_vr: LOGIN_REQUIRED - Sign in to confirm you’re not a bot mweb: LOGIN_REQUIRED - Sign in to confirm you’",
+   "home": [
+    8,
+    8,
+    "2026-12-23",
+    "1.10.3"
+   ],
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "1.10.3",
+     "arrived": 3,
+     "of": 24
+    }
+   ],
+   "slug": "youtube-caption-extractor",
+   "update": "npm install youtube-caption-extractor@latest",
+   "note": "It passes on what YouTube says, so on a server you see the true reason: \"Sign in to confirm you're not a bot\".",
+   "page": "youtube-transcript",
+   "package": "youtube-transcript-suprsonic",
+   "released": "2026-10-18"
+  },
+  {
+   "library": "athlon1600/youtube-downloader",
+   "language": "PHP",
+   "kind": "file",
+   "version": "4.0.1",
+   "arrived": 0,
+   "of": 24,
+   "verdict": "no video arrives",
+   "said": "does not start: Declaration of YouTube\\Browser::setUserAgent(string $agent): void must be compatible with Curl\\BrowserClient::setUserAgent($user_agent): void",
+   "home": null,
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "4.0.1",
+     "arrived": 0,
+     "of": 24
+    }
+   ],
+   "slug": "php-youtube-downloader",
+   "update": "composer require athlon1600/youtube-downloader",
+   "note": "As it is installed today it ends with PHP's \"Declaration of ... must be compatible\" before it asks YouTube anything. With athlon1600/php-curl-client older than 1.3 it starts, and got none of 64 videos on our servers on 25 December 2026.",
+   "page": "php",
+   "package": "suprsonic/youtube-downloader",
+   "released": "2026-06-01"
+  },
+  {
+   "library": "kclauhk/youtube-downloader",
+   "language": "PHP",
+   "kind": "file",
+   "version": "4.3.13",
+   "arrived": 2,
+   "of": 24,
+   "verdict": "refused on servers",
+   "said": "YouTubeException: Sign in to confirm you’re not a bot",
+   "home": null,
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "4.3.13",
+     "arrived": 2,
+     "of": 24
+    }
+   ],
+   "slug": "kclauhk-youtube-downloader",
+   "update": "composer require kclauhk/youtube-downloader",
+   "note": "A copy of athlon1600/youtube-downloader with the same calls that is still kept up.",
+   "page": "php",
+   "package": "suprsonic/youtube-downloader",
+   "released": "2026-09-26"
+  },
+  {
+   "library": "kkdai/youtube",
+   "language": "Go",
+   "kind": "file",
+   "version": "2.10.8",
+   "arrived": 3,
+   "of": 24,
+   "verdict": "refused on servers",
+   "said": "youtube requires a sign-in to confirm you're not a bot",
+   "home": null,
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "2.10.8",
+     "arrived": 3,
+     "of": 24
+    }
+   ],
+   "slug": "kkdai-youtube",
+   "update": "go get github.com/kkdai/youtube/v2@latest",
+   "note": "It is best known for its command youtubedr and as a Go module. For most videos YouTube has no file with picture and sound together, so its command joins two files with FFmpeg.",
+   "page": "go",
+   "package": "suprsonic.ai/go/youtube",
+   "released": "2026-11-08"
+  },
+  {
+   "library": "YoutubeExplode",
+   "language": ".NET",
+   "kind": "file",
+   "version": "6.6.4",
+   "arrived": 3,
+   "of": 24,
+   "verdict": "refused on servers",
+   "said": "VideoUnavailableException: Video '...' is not available. Reason: Sign in to confirm you’re not a bot.",
+   "home": null,
+   "checked": "2026-12-25",
+   "days": [
+    {
+     "date": "2026-12-25",
+     "version": "6.6.4",
+     "arrived": 3,
+     "of": 24
+    }
+   ],
+   "slug": "youtubeexplode",
+   "update": "dotnet add package YoutubeExplode",
+   "note": "For most videos YouTube gives picture and sound apart. YoutubeExplode.Converter joins them with FFmpeg.",
+   "page": "dotnet",
+   "package": "Suprsonic.YoutubeDownloader",
+   "released": "2026-11-30"
+  }
+ ]
+}
