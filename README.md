@@ -6,7 +6,7 @@ hand. A library's name leads to its own page: what to do on your computer, and w
 
 <!-- results -->
 
-**Checked on 25 December 2026.** Every file and transcript that arrived was of one video, https://www.youtube.com/watch?v=dQw4w9WgXcQ, which has more than a billion views. A library tried with that video alone seems to work on a server when it does not.
+**Checked on 26 December 2026.** Every file and transcript that arrived was of one video, https://www.youtube.com/watch?v=dQw4w9WgXcQ, which has more than a billion views. A library tried with that video alone seems to work on a server when it does not.
 
 ### Python
 
@@ -41,7 +41,7 @@ hand. A library's name leads to its own page: what to do on your computer, and w
 
 | Library | On cloud servers | At home | What that means |
 |---|---|---|---|
-| [`kkdai/youtube`](https://suprsonic.ai/youtube-library-status/kkdai-youtube?utm_source=youtube-library-status&utm_medium=readme) 2.10.8 | 3 of 24 | not tried | It works, but YouTube refuses it on a server |
+| [`kkdai/youtube`](https://suprsonic.ai/youtube-library-status/kkdai-youtube?utm_source=youtube-library-status&utm_medium=readme) 2.11.1 | 3 of 24 | not tried | It works, but YouTube refuses it on a server |
 
 ### .NET
 
