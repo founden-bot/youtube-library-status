@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "videos": 8,
  "only_video": "dQw4w9WgXcQ",
  "libraries": [
@@ -18,7 +18,7 @@
     "2026-12-24",
     "2026.12.12"
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -28,6 +28,12 @@
     },
     {
      "date": "2026-12-26",
+     "version": "2026.12.12",
+     "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-27",
      "version": "2026.12.12",
      "arrived": 3,
      "of": 24
@@ -44,18 +50,18 @@
    "library": "pytube",
    "language": "Python",
    "kind": "file",
-   "version": "17.0.0",
+   "version": "17.1.0",
    "arrived": 3,
    "of": 24,
    "verdict": "refused on servers",
-   "said": "HTTPError: HTTP Error 404: Not Found",
+   "said": "BotDetection: ... could not be loaded: YouTube is asking to confirm you are not a bot. Try another network or client, or pass a po_token_verifier to YouTube().",
    "home": [
     8,
     8,
     "2026-12-23",
     "16.2.1"
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -68,6 +74,12 @@
      "version": "17.0.0",
      "arrived": 3,
      "of": 24
+    },
+    {
+     "date": "2026-12-27",
+     "version": "17.1.0",
+     "arrived": 3,
+     "of": 24
     }
    ],
    "slug": "pytube",
@@ -75,7 +87,7 @@
    "note": "Version 15.0.0 of May 2023, which many projects still have, gets nothing, not even at home. New versions have come out since 21 December 2026. They need a recent Python, and FFmpeg to join picture and sound. If pip keeps giving you 15.0.0, your Python is too old for them.",
    "page": "pytube",
    "package": "pytube-suprsonic",
-   "released": "2026-12-24"
+   "released": "2026-12-27"
   },
   {
    "library": "pytubefix",
@@ -92,7 +104,7 @@
     "2026-12-23",
     "11.5.0"
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -102,6 +114,12 @@
     },
     {
      "date": "2026-12-26",
+     "version": "11.5.0",
+     "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-27",
      "version": "11.5.0",
      "arrived": 3,
      "of": 24
@@ -124,7 +142,7 @@
    "verdict": "no video arrives",
    "said": "RuntimeError: ERROR: Sign in to confirm you’re not a bot",
    "home": null,
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -134,6 +152,12 @@
     },
     {
      "date": "2026-12-26",
+     "version": "2021.12.17",
+     "arrived": 0,
+     "of": 24
+    },
+    {
+     "date": "2026-12-27",
      "version": "2021.12.17",
      "arrived": 0,
      "of": 24
@@ -151,7 +175,7 @@
    "language": "Python",
    "kind": "transcript",
    "version": "1.2.6",
-   "arrived": 3,
+   "arrived": 2,
    "of": 24,
    "verdict": "refused on servers",
    "said": "RequestBlocked: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=...! This is most likely caused by: YouTube is blocking requests from your IP. This usually is due to one of the following rea",
@@ -161,7 +185,7 @@
     "2026-12-23",
     "1.2.6"
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -173,6 +197,12 @@
      "date": "2026-12-26",
      "version": "1.2.6",
      "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-27",
+     "version": "1.2.6",
+     "arrived": 2,
      "of": 24
     }
    ],
@@ -198,7 +228,7 @@
     "2026-12-23",
     "4.11.5"
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -208,6 +238,12 @@
     },
     {
      "date": "2026-12-26",
+     "version": "4.11.5",
+     "arrived": 0,
+     "of": 24
+    },
+    {
+     "date": "2026-12-27",
      "version": "4.11.5",
      "arrived": 0,
      "of": 24
@@ -235,7 +271,7 @@
     "2026-12-23",
     "5.2.3"
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -245,6 +281,12 @@
     },
     {
      "date": "2026-12-26",
+     "version": "5.2.3",
+     "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-27",
      "version": "5.2.3",
      "arrived": 3,
      "of": 24
@@ -272,7 +314,7 @@
     "2026-12-23",
     "18.3.0"
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -282,6 +324,12 @@
     },
     {
      "date": "2026-12-26",
+     "version": "18.3.0",
+     "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-27",
      "version": "18.3.0",
      "arrived": 3,
      "of": 24
@@ -309,7 +357,7 @@
     "2026-12-23",
     "3.1.20"
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -319,6 +367,12 @@
     },
     {
      "date": "2026-12-26",
+     "version": "3.1.20",
+     "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-27",
      "version": "3.1.20",
      "arrived": 3,
      "of": 24
@@ -346,7 +400,7 @@
     "2026-12-23",
     "1.3.1"
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -356,6 +410,12 @@
     },
     {
      "date": "2026-12-26",
+     "version": "1.3.1",
+     "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-27",
      "version": "1.3.1",
      "arrived": 3,
      "of": 24
@@ -373,7 +433,7 @@
    "language": "Node",
    "kind": "transcript",
    "version": "2.0.6",
-   "arrived": 3,
+   "arrived": 2,
    "of": 24,
    "verdict": "refused on servers",
    "said": "YoutubeTranscriptTooManyRequestError: YouTube is receiving too many requests from your IP address. Please try again later or use a proxy. If the issue persists, consider reducing the frequency of requests.",
@@ -383,7 +443,7 @@
     "2026-12-23",
     "2.0.5"
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -395,6 +455,12 @@
      "date": "2026-12-26",
      "version": "2.0.6",
      "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-27",
+     "version": "2.0.6",
+     "arrived": 2,
      "of": 24
     }
    ],
@@ -420,7 +486,7 @@
     "2026-12-23",
     "1.10.3"
    ],
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -430,6 +496,12 @@
     },
     {
      "date": "2026-12-26",
+     "version": "1.10.3",
+     "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-27",
      "version": "1.10.3",
      "arrived": 3,
      "of": 24
@@ -452,7 +524,7 @@
    "verdict": "no video arrives",
    "said": "does not start: Declaration of YouTube\\Browser::setUserAgent(string $agent): void must be compatible with Curl\\BrowserClient::setUserAgent($user_agent): void",
    "home": null,
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -462,6 +534,12 @@
     },
     {
      "date": "2026-12-26",
+     "version": "4.0.1",
+     "arrived": 0,
+     "of": 24
+    },
+    {
+     "date": "2026-12-27",
      "version": "4.0.1",
      "arrived": 0,
      "of": 24
@@ -479,12 +557,12 @@
    "language": "PHP",
    "kind": "file",
    "version": "4.3.13",
-   "arrived": 2,
+   "arrived": 3,
    "of": 24,
    "verdict": "refused on servers",
    "said": "YouTubeException: Sign in to confirm you’re not a bot",
    "home": null,
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -496,6 +574,12 @@
      "date": "2026-12-26",
      "version": "4.3.13",
      "arrived": 2,
+     "of": 24
+    },
+    {
+     "date": "2026-12-27",
+     "version": "4.3.13",
+     "arrived": 3,
      "of": 24
     }
    ],
@@ -511,12 +595,12 @@
    "language": "Go",
    "kind": "file",
    "version": "2.11.1",
-   "arrived": 3,
+   "arrived": 2,
    "of": 24,
    "verdict": "refused on servers",
    "said": "youtube requires a sign-in to confirm you're not a bot",
    "home": null,
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -528,6 +612,12 @@
      "date": "2026-12-26",
      "version": "2.11.1",
      "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-27",
+     "version": "2.11.1",
+     "arrived": 2,
      "of": 24
     }
    ],
@@ -543,12 +633,12 @@
    "language": ".NET",
    "kind": "file",
    "version": "6.6.4",
-   "arrived": 3,
+   "arrived": 2,
    "of": 24,
    "verdict": "refused on servers",
    "said": "VideoUnavailableException: Video '...' is not available. Reason: Sign in to confirm you’re not a bot.",
    "home": null,
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "days": [
     {
      "date": "2026-12-25",
@@ -560,6 +650,12 @@
      "date": "2026-12-26",
      "version": "6.6.4",
      "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-27",
+     "version": "6.6.4",
+     "arrived": 2,
      "of": 24
     }
    ],
