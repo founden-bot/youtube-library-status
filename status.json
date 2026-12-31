@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "videos": 8,
  "only_video": "dQw4w9WgXcQ",
  "libraries": [
@@ -18,7 +18,7 @@
     "2026-12-24",
     "2026.12.12"
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -46,6 +46,12 @@
     },
     {
      "date": "2026-12-30",
+     "version": "2026.12.12",
+     "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-31",
      "version": "2026.12.12",
      "arrived": 3,
      "of": 24
@@ -73,7 +79,7 @@
     "2026-12-23",
     "16.2.1"
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -101,6 +107,12 @@
     },
     {
      "date": "2026-12-30",
+     "version": "17.1.0",
+     "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-31",
      "version": "17.1.0",
      "arrived": 3,
      "of": 24
@@ -128,7 +140,7 @@
     "2026-12-23",
     "11.5.0"
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -159,6 +171,12 @@
      "version": "11.5.0",
      "arrived": 3,
      "of": 24
+    },
+    {
+     "date": "2026-12-31",
+     "version": "11.5.0",
+     "arrived": 3,
+     "of": 24
     }
    ],
    "slug": "pytubefix",
@@ -178,7 +196,7 @@
    "verdict": "no video arrives",
    "said": "RuntimeError: ERROR: Sign in to confirm you’re not a bot",
    "home": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -206,6 +224,12 @@
     },
     {
      "date": "2026-12-30",
+     "version": "2021.12.17",
+     "arrived": 0,
+     "of": 24
+    },
+    {
+     "date": "2026-12-31",
      "version": "2021.12.17",
      "arrived": 0,
      "of": 24
@@ -233,7 +257,7 @@
     "2026-12-23",
     "1.2.6"
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -261,6 +285,12 @@
     },
     {
      "date": "2026-12-30",
+     "version": "1.2.6",
+     "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-31",
      "version": "1.2.6",
      "arrived": 3,
      "of": 24
@@ -288,7 +318,7 @@
     "2026-12-23",
     "4.11.5"
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -316,6 +346,12 @@
     },
     {
      "date": "2026-12-30",
+     "version": "4.11.5",
+     "arrived": 0,
+     "of": 24
+    },
+    {
+     "date": "2026-12-31",
      "version": "4.11.5",
      "arrived": 0,
      "of": 24
@@ -343,7 +379,7 @@
     "2026-12-23",
     "5.2.3"
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -371,6 +407,12 @@
     },
     {
      "date": "2026-12-30",
+     "version": "5.2.3",
+     "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-31",
      "version": "5.2.3",
      "arrived": 3,
      "of": 24
@@ -398,7 +440,7 @@
     "2026-12-23",
     "18.3.0"
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -426,6 +468,12 @@
     },
     {
      "date": "2026-12-30",
+     "version": "18.3.0",
+     "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-31",
      "version": "18.3.0",
      "arrived": 3,
      "of": 24
@@ -453,7 +501,7 @@
     "2026-12-23",
     "3.1.20"
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -481,6 +529,12 @@
     },
     {
      "date": "2026-12-30",
+     "version": "3.1.20",
+     "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-31",
      "version": "3.1.20",
      "arrived": 3,
      "of": 24
@@ -508,7 +562,7 @@
     "2026-12-23",
     "1.3.1"
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -539,6 +593,12 @@
      "version": "1.3.1",
      "arrived": 3,
      "of": 24
+    },
+    {
+     "date": "2026-12-31",
+     "version": "1.3.1",
+     "arrived": 3,
+     "of": 24
     }
    ],
    "slug": "youtube-transcript",
@@ -553,7 +613,7 @@
    "language": "Node",
    "kind": "transcript",
    "version": "2.0.6",
-   "arrived": 3,
+   "arrived": 2,
    "of": 24,
    "verdict": "refused on servers",
    "said": "YoutubeTranscriptTooManyRequestError: YouTube is receiving too many requests from your IP address. Please try again later or use a proxy. If the issue persists, consider reducing the frequency of requests.",
@@ -563,7 +623,7 @@
     "2026-12-23",
     "2.0.5"
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -593,6 +653,12 @@
      "date": "2026-12-30",
      "version": "2.0.6",
      "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-31",
+     "version": "2.0.6",
+     "arrived": 2,
      "of": 24
     }
    ],
@@ -618,7 +684,7 @@
     "2026-12-23",
     "1.10.3"
    ],
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -646,6 +712,12 @@
     },
     {
      "date": "2026-12-30",
+     "version": "1.10.3",
+     "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-31",
      "version": "1.10.3",
      "arrived": 3,
      "of": 24
@@ -668,7 +740,7 @@
    "verdict": "no video arrives",
    "said": "does not start: Declaration of YouTube\\Browser::setUserAgent(string $agent): void must be compatible with Curl\\BrowserClient::setUserAgent($user_agent): void",
    "home": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -696,6 +768,12 @@
     },
     {
      "date": "2026-12-30",
+     "version": "4.0.1",
+     "arrived": 0,
+     "of": 24
+    },
+    {
+     "date": "2026-12-31",
      "version": "4.0.1",
      "arrived": 0,
      "of": 24
@@ -718,7 +796,7 @@
    "verdict": "refused on servers",
    "said": "YouTubeException: Sign in to confirm you’re not a bot",
    "home": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -749,6 +827,12 @@
      "version": "4.3.13",
      "arrived": 3,
      "of": 24
+    },
+    {
+     "date": "2026-12-31",
+     "version": "4.3.13",
+     "arrived": 3,
+     "of": 24
     }
    ],
    "slug": "kclauhk-youtube-downloader",
@@ -763,12 +847,12 @@
    "language": "Go",
    "kind": "file",
    "version": "2.12.0",
-   "arrived": 3,
+   "arrived": 2,
    "of": 24,
    "verdict": "refused on servers",
    "said": "youtube requires a sign-in to confirm you're not a bot",
    "home": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -799,6 +883,12 @@
      "version": "2.12.0",
      "arrived": 3,
      "of": 24
+    },
+    {
+     "date": "2026-12-31",
+     "version": "2.12.0",
+     "arrived": 2,
+     "of": 24
     }
    ],
    "slug": "kkdai-youtube",
@@ -813,12 +903,12 @@
    "language": ".NET",
    "kind": "file",
    "version": "6.6.5",
-   "arrived": 3,
+   "arrived": 1,
    "of": 24,
    "verdict": "refused on servers",
-   "said": "VideoUnavailableException: Video '...' is not available. Reason: Sign in to confirm you’re not a bot.",
+   "said": "HttpRequestException: Response status code does not indicate success: 403 (Forbidden).",
    "home": null,
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "days": [
     {
      "date": "2026-12-25",
@@ -848,6 +938,12 @@
      "date": "2026-12-30",
      "version": "6.6.5",
      "arrived": 3,
+     "of": 24
+    },
+    {
+     "date": "2026-12-31",
+     "version": "6.6.5",
+     "arrived": 1,
      "of": 24
     }
    ],

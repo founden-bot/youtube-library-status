@@ -6,7 +6,7 @@ hand. A library's name leads to its own page: what to do on your computer, and w
 
 <!-- results -->
 
-**Checked on 30 December 2026.** Every file and transcript that arrived was of one video, https://www.youtube.com/watch?v=dQw4w9WgXcQ, which has more than a billion views. A library tried with that video alone seems to work on a server when it does not.
+**Checked on 31 December 2026.** Every file and transcript that arrived was of one video, https://www.youtube.com/watch?v=dQw4w9WgXcQ, which has more than a billion views. A library tried with that video alone seems to work on a server when it does not.
 
 ### Python
 
@@ -27,7 +27,7 @@ hand. A library's name leads to its own page: what to do on your computer, and w
 | [`youtubei.js`](https://suprsonic.ai/youtube-library-status/youtubei-js?utm_source=youtube-library-status&utm_medium=readme) 18.3.0 | 3 of 24 | 4 of 8 | It works, but YouTube refuses it on a server |
 | [`youtube-dl-exec`](https://suprsonic.ai/youtube-library-status/youtube-dl-exec?utm_source=youtube-library-status&utm_medium=readme) 3.1.20 | 3 of 24 | 8 of 8 | It works, but YouTube refuses it on a server |
 | [`youtube-transcript`](https://suprsonic.ai/youtube-library-status/youtube-transcript?utm_source=youtube-library-status&utm_medium=readme) 1.3.1 | 3 of 24 transcripts | 8 of 8 | It works, but YouTube refuses it on a server |
-| [`youtube-transcript-plus`](https://suprsonic.ai/youtube-library-status/youtube-transcript-plus?utm_source=youtube-library-status&utm_medium=readme) 2.0.6 | 3 of 24 transcripts | 8 of 8 | It works, but YouTube refuses it on a server |
+| [`youtube-transcript-plus`](https://suprsonic.ai/youtube-library-status/youtube-transcript-plus?utm_source=youtube-library-status&utm_medium=readme) 2.0.6 | 2 of 24 transcripts | 8 of 8 | It works, but YouTube refuses it on a server |
 | [`youtube-caption-extractor`](https://suprsonic.ai/youtube-library-status/youtube-caption-extractor?utm_source=youtube-library-status&utm_medium=readme) 1.10.3 | 3 of 24 transcripts | 8 of 8 | It works, but YouTube refuses it on a server |
 
 ### PHP
@@ -41,13 +41,13 @@ hand. A library's name leads to its own page: what to do on your computer, and w
 
 | Library | On cloud servers | At home | What that means |
 |---|---|---|---|
-| [`kkdai/youtube`](https://suprsonic.ai/youtube-library-status/kkdai-youtube?utm_source=youtube-library-status&utm_medium=readme) 2.12.0 | 3 of 24 | not tried | It works, but YouTube refuses it on a server |
+| [`kkdai/youtube`](https://suprsonic.ai/youtube-library-status/kkdai-youtube?utm_source=youtube-library-status&utm_medium=readme) 2.12.0 | 2 of 24 | not tried | It works, but YouTube refuses it on a server |
 
 ### .NET
 
 | Library | On cloud servers | At home | What that means |
 |---|---|---|---|
-| [`YoutubeExplode`](https://suprsonic.ai/youtube-library-status/youtubeexplode?utm_source=youtube-library-status&utm_medium=readme) 6.6.5 | 3 of 24 | not tried | It works, but YouTube refuses it on a server |
+| [`YoutubeExplode`](https://suprsonic.ai/youtube-library-status/youtubeexplode?utm_source=youtube-library-status&utm_medium=readme) 6.6.5 | 1 of 24 | not tried | It works, but YouTube refuses it on a server |
 
 <!-- /results -->
 
